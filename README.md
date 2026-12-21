@@ -1,8 +1,8 @@
-# VZ200 - MC 1000
+# Jogos VZ200 - MC 1000
 
 Jogos do **Dick Smith Electronics VZ-200** (Laser 200/VZ300) convertidos para o
 **CCE MC-1000**, em sequências de 4, num repositório único — a mesma sistemática
-do conjunto ZX 81 - MC 1000. São implementações originais que recriam as regras
+do conjunto Jogos ZX81 - MC 1000. São implementações originais que recriam as regras
 genéricas de cada clássico: código, desenhos e sons próprios, sem cópia do
 programa original; a base declarada de cada conversão está no README do jogo.
 
@@ -11,7 +11,7 @@ VRAM, a resolução gráfica do VZ-200) e **CG6** (128×192, 6 KB de VRAM), cada
 com fita principal de modo de jogo (`TLOAD`), fita reserva BASIC (`LOAD` + `RUN`),
 `.cas` e previews. As fontes completas estão na pasta de cada jogo neste
 repositório; as fitas e previews vão nos pacotes ZIP por sequência da
-[Release v1.0](https://github.com/softwaremhacker-commits/vz200-mc-1000/releases/tag/v1.0).
+[Release v1.0](https://github.com/softwaremhacker-commits/jogos-vz200-mc-1000/releases/tag/v1.0).
 
 Preparado por Marcelo Coelho Silva.
 
@@ -36,7 +36,7 @@ repositório, com Release nova por sequência.
 3. [Ghost Hunter](ghost-hunter/) — caça aos fantasmas no labirinto.
 4. [Hoppy](hoppy/) — o sapo atravessa rua e rio até os cinco ninhos.
 
-Pacote: [vz200-mc-1000-seq01.zip](https://github.com/softwaremhacker-commits/vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq01.zip)
+Pacote: [vz200-mc-1000-seq01.zip](https://github.com/softwaremhacker-commits/jogos-vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq01.zip)
 
 ## Sequência 02
 
@@ -45,7 +45,7 @@ Pacote: [vz200-mc-1000-seq01.zip](https://github.com/softwaremhacker-commits/vz2
 7. [Cosmic Rescue](cosmic-rescue/) — voo sobre terreno rolante, tiro, bomba e combustível.
 8. [Moon Patrol](moon-patrol/) — veículo lunar pulando crateras e atirando.
 
-Pacote: [vz200-mc-1000-seq02.zip](https://github.com/softwaremhacker-commits/vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq02.zip)
+Pacote: [vz200-mc-1000-seq02.zip](https://github.com/softwaremhacker-commits/jogos-vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq02.zip)
 
 ## Sequência 03
 
@@ -54,7 +54,7 @@ Pacote: [vz200-mc-1000-seq02.zip](https://github.com/softwaremhacker-commits/vz2
 11. [Mousetrap](mousetrap/) — o rato coleta queijo e foge dos gatos.
 12. [Alien Escape](alien-escape/) — fuga alienígena de ação.
 
-Pacote: [vz200-mc-1000-seq03.zip](https://github.com/softwaremhacker-commits/vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq03.zip)
+Pacote: [vz200-mc-1000-seq03.zip](https://github.com/softwaremhacker-commits/jogos-vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq03.zip)
 
 ## Sequência 04
 
@@ -63,7 +63,7 @@ Pacote: [vz200-mc-1000-seq03.zip](https://github.com/softwaremhacker-commits/vz2
 15. [Caverns of Venus](caverns-of-venus/) — voo por caverna rolante com gravidade e tesouros.
 16. [Pak Man](pak-man/) — labirinto de pontos, fantasmas e pílulas de energia.
 
-Pacote: [vz200-mc-1000-seq04.zip](https://github.com/softwaremhacker-commits/vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq04.zip)
+Pacote: [vz200-mc-1000-seq04.zip](https://github.com/softwaremhacker-commits/jogos-vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq04.zip)
 
 ## Sequência 05
 
@@ -72,7 +72,7 @@ Pacote: [vz200-mc-1000-seq04.zip](https://github.com/softwaremhacker-commits/vz2
 19. [Base Defender](base-defender/) — bateria central defendendo as instalações.
 20. [Astro Save](astro-save/) — resgate espacial de ação.
 
-Pacote: [vz200-mc-1000-seq05.zip](https://github.com/softwaremhacker-commits/vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq05.zip)
+Pacote: [vz200-mc-1000-seq05.zip](https://github.com/softwaremhacker-commits/jogos-vz200-mc-1000/releases/download/v1.0/vz200-mc-1000-seq05.zip)
 
 ## Crédito
 
